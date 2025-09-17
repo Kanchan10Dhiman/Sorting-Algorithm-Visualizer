@@ -1,0 +1,93 @@
+/* Background + fonts */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+h1 {
+  margin: 20px 0;
+  font-size: 28px;
+  letter-spacing: 1px;
+  color: #fff;
+}
+
+/* Controls styling */
+.controls {
+  margin: 15px;
+  padding: 10px;
+}
+
+.controls input, 
+.controls button, 
+.controls select {
+  margin: 5px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+button {
+  background: #4e54c8;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #6366f1;
+  transform: scale(1.05);
+}
+
+select {
+  background: #4e54c8;
+  color: #fff;
+}
+
+/* Bars container */
+.bars {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  height: 400px;
+  margin: 20px auto;
+  border-radius: 10px;
+  width: 90%;
+  background: rgba(255,255,255,0.15);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  padding: 10px;
+}
+
+/* Individual bars */
+.bar {
+  background: #43cea2;
+  margin: 2px;
+  border-radius: 4px 4px 0 0;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  transition: height 0.2s;
+}
+
+/* Labels on top of bars */
+.label {
+  position: absolute;
+  top: -20px;
+  font-size: 12px;
+  font-weight: bold;
+  color: #fff;
+}
+
+footer {
+  margin: 10px 0;
+  font-size: 13px;
+  color: #eee;
+}
